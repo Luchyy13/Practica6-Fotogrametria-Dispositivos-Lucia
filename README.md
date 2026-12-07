@@ -1,6 +1,6 @@
 ## Fotogrametría – Muñeca Draculaura
 
-*Lucía López Sánchez*
+Lucía López Sánchez
 
 Proyecto de fotogrametría de una muñeca Draculaura (Monster High).
 

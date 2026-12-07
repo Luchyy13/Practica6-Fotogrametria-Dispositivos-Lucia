@@ -12,26 +12,25 @@ Proyecto de fotogrametría de una muñeca Draculaura (Monster High).
 
 ## Galería de imágenes
 
-## Comparación mano-muñeca-tamaño
+### Comparación mano-muñeca-tamaño
 
-![Comparación mano-muñeca-tamaño](Images/Comparacion-mano-muñeca-tamaño.png)
+![Comparación mano-muñeca-tamaño](CapturasFotogrametría/Comparacion.png)
 
 ### LOD 0 y LOD 1
 
-![LOD 0 y LOD 1](Images/Lod0Lod1.jpeg)
+![LOD 0 y LOD 1](CapturasFotogrametría/Lod0Lod1.jpeg)
 
 ### LOD 2 y LOD 3
 
-![LOD 2 y LOD 3](Images/Lod2Lod3.jpeg)
+![LOD 2 y LOD 3](CapturasFotogrametría/Lod2Lod3.jpeg)
 
 ### Malla original
 
-![Malla original](Images/MallaOriginal.jpeg)
+![Malla original](CapturasFotogrametría/MallaOriginal.jpeg)
 
 ### Modelo en habitación
 
-![Modelo en habitación](Images/ModeloEnHabitacion.png)
-
+![Modelo en habitación](CapturasFotogrametría/ModeloEnHabitacion.png)
 ## Cambios realizados
 
 - Ajuste del tamaño de la muñeca para obtener una escala correcta.

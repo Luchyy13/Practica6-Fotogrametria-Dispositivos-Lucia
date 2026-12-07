@@ -2,6 +2,10 @@
 
 Lucía López Sánchez
 
+ENLACE A MODELO ORIGINAL .OBJ + IMAGENES FOTOGRAMETRÍA:
+https://universidaddeburgos-my.sharepoint.com/:f:/g/personal/lls1011_alu_ubu_es/IgDekTyh7V7IRIbcZp53rtmyARJVcuCblqE2obsv0ZO7Tco
+
+
 Proyecto de fotogrametría de una muñeca Draculaura (Monster High).
 
 ## Fotogrametría

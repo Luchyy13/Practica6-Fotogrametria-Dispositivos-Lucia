@@ -14,7 +14,7 @@ Proyecto de fotogrametría de una muñeca Draculaura (Monster High).
 
 ### Comparación mano-muñeca-tamaño
 
-![Comparación mano-muñeca-tamaño](CapturasFotogrametría/Comparacion.png)
+![ComparacionManoMuñeca](CapturasFotogrametría/ComparacionManoMuñeca.png)
 
 ### LOD 0 y LOD 1
 
